@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resultados Meta Ads — Europastry</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--line:#e7e2d8;--ink:#1d2a22;--mut:#6f7a72;--green:#1f4a33;--sand:#f1eadc;--red:#c0392b;--ok:#1e8a4c;--amb:#c98a0b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:20px 24px 60px}
+header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+.plat label{display:block;font-size:10px;letter-spacing:.08em;color:var(--mut);text-transform:uppercase;margin-bottom:3px}
+select,input[type=date],input[type=search]{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.logo{height:56px;border-radius:12px;background:var(--green);color:#f1eadc;display:flex;align-items:center;justify-content:center;padding:0 18px}.logo svg{height:22px;width:auto;display:block}
+h1{font-size:21px;margin:0}.sub{color:var(--mut);font-size:12px}
+.pill{margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 14px;font-size:12px;display:flex;align-items:center;gap:6px}.pill i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.range{font-size:12px;color:var(--mut);margin:12px 0}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi .l{font-size:12px;color:var(--mut)}.kpi .v{font-size:25px;font-weight:700;margin:2px 0}.kpi .d{font-size:11px}
+.good{color:var(--ok)}.bad{color:var(--red)}.neu{color:var(--mut)}
+.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-bottom:14px;flex-wrap:wrap}
+.tab{padding:9px 0;cursor:pointer;font-weight:600;color:#44504a;border-bottom:2px solid transparent;background:none;border-top:0;border-left:0;border-right:0;font-size:14px}
+.tab.on{color:var(--green);border-bottom-color:#2f6fd0}
+.filters{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}
+.filters .f label{display:block;font-size:11px;color:var(--mut);margin-bottom:3px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:7px 12px;font:inherit;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}.seg button.on{background:var(--green);color:#fff}
+details.ms{position:relative}details.ms summary{list-style:none;cursor:pointer;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;min-width:200px}
+details.ms .menu{position:absolute;z-index:20;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:4px;min-width:340px;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+details.ms .menu label{display:flex;gap:6px;padding:3px 2px;font-size:12px;color:var(--ink)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px;overflow-x:auto}
+.box h3{margin:0 0 10px;font-size:15px}.box h3 span{font-weight:400;color:var(--mut);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:12.5px;white-space:nowrap}
+th{font-size:11px;text-align:right;color:#38443d;padding:7px 8px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;font-weight:700}
+th:first-child,td:first-child{text-align:left}td{padding:8px;border-bottom:1px solid #f0ece3;text-align:right}
+tr.tot td{font-weight:700;border-top:2px solid var(--line);background:#fcfbf8}
+tr.camp td{background:#fcfbf8;font-weight:600}tr.adset td{color:#3b463f}tr.adset td:first-child{padding-left:34px}
+tr.dim td{color:#a4aaa5}.na{color:#a4aaa5}
+.arrow{display:inline-block;width:16px;cursor:pointer;color:var(--mut)}
+.st{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:#e9e9e6;color:#555}.st.on{background:#e0f3e6;color:var(--ok)}
+.amb{color:var(--amb);font-weight:700}.red{color:var(--red);font-weight:700}
+.foot{font-size:11px;color:var(--mut);margin-top:8px;line-height:1.5}
+.thumb{width:54px;height:54px;border-radius:8px;object-fit:cover;cursor:pointer;border:1px solid var(--line);background:#eee}
+.adn{display:flex;gap:10px;align-items:center;max-width:380px;white-space:normal;text-align:left}.adn small{display:block;color:var(--mut)}
+.tag{font-size:10px;background:var(--sand);padding:1px 6px;border-radius:6px;color:#5b4f2f;margin-left:4px}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:50}
+#modal .m{background:#fff;border-radius:14px;padding:16px;max-width:420px;width:92%;text-align:center}
+#modal img{max-width:100%;border-radius:10px}#modal a{display:inline-block;margin-top:10px;background:var(--red);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none}
+.bst{background:#e6f5ea;font-weight:700}.wst{background:#fbe9e6;font-weight:700}
+.ins h2{font-size:16px;margin:22px 0 10px}.ins .sum{background:var(--sand);border-radius:12px;padding:14px 18px;margin-bottom:14px}.ins .sum li{margin:4px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:12px}
+.icard{background:#fff;border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:10px;padding:12px 14px;font-size:13px}
+.icard.bad{border-left-color:var(--red)}.icard h4{margin:4px 0 6px;font-size:14px}.icard p{margin:4px 0}.icard .hyp{color:#5b4f2f}
+.lv{font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}.conf{float:right;font-size:11px;padding:1px 8px;border-radius:10px;background:#eee}
+.conf.alta{background:#dff3e5;color:#1e8a4c}.conf.media{background:#fdf1d3;color:#9a6a00}.conf.baja{background:#fbe3e0;color:#c0392b}
+.otable td,.otable th{white-space:normal;text-align:left;vertical-align:top}.imp{font-weight:700}
+.cls{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600}.cls.g{background:#dff3e5;color:#1e8a4c}.cls.w{background:#fdf1d3;color:#9a6a00}.cls.l{background:#fbe3e0;color:#c0392b}.cls.n{background:#eee;color:#666}
+.empty{padding:30px;text-align:center;color:var(--mut)}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><div class="wrap">
+<header>
+ <div class="plat"><label>Plataforma</label><select id="chan"><option value="meta">Meta Ads</option><option value="google" disabled>Google Ads (próximamente)</option></select></div>
+ <div class="logo" title="Europastry"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4742 840" fill="currentColor"><path d="M4626.1,264.9 c-25.3,1.8 -50.5,2.7 -74.8,2.7 c-20.6,0 -55.2,-0.9 -88.9,-2.7 c-7.5,4.6 -8.4,19.1 -1.9,26.4 l31.8,6.4 c14,2.7 17.8,7.3 17.8,15.5 c0,3.7 -11.2,39.2 -33.7,88.4 l-28.1,61.1 c-12.2,26.4 -26.2,55.6 -29.9,56.5 c-2.8,-0.9 -14,-22.8 -31.8,-69.3 l-41.2,-104.8 c-15.9,-40.1 -15,-43.7 6.6,-48.3 l28.1,-5.5 c6.6,-6.4 5.6,-22.8 -1.9,-26.4 c-31.8,1.8 -66.4,2.7 -99.2,2.7 c-34.6,0 -73,-0.9 -103.8,-2.7 c-10.3,3.7 -10.3,19.1 -2.8,26.4 L4191.1,294.9 c35.6,7.3 42.1,21 64.6,77.5 l75.8,191.5 c14,34.7 15.9,53.8 15.9,67.5 c0,38.3 -10.6,60.3 -30.2,87.6 c-9.3,12.8 -26.2,18.2 -39.3,18.2 l-20.6,0.9 c-26.2,0 -47.7,11 -47.7,41 c0,26.4 15.9,48.3 51.5,48.3 c30.9,0 55.2,-14.6 71.1,-49.2 C4371.3,694.4 4438.1,558.4 4470.8,496.4 l47.7,-93 c29,-56.5 46.8,-83 57.1,-92.1 c12.2,-12.8 42.1,-17.3 53.3,-20 c6.6,-6.4 6.6,-23.7 -2.8,-26.4 zm-460.1,34.6 c0,-23.7 -18.7,-44.7 -51.5,-44.7 c-31.8,0 -62.7,27.4 -91.7,47.4 c-5.6,0 -9.3,-4.6 -9.3,-10.9 c0,-8.2 0.9,-23.7 1.9,-41 c-1.9,-5.5 -7.5,-8.2 -13.1,-8.2 c-28.1,16.4 -77.6,36.5 -117.9,49.2 c-3.7,4.6 -3.7,17.3 -0.9,21 l11.2,6.4 C3918.1,332.3 3918.1,343.3 3918.1,384.3 v134 c0,67.5 -3.7,77.5 -35.5,82 l-16.8,2.7 c-6.5,6.4 -5.6,22.8 1.9,26.4 c35.6,-1.8 66.4,-2.7 97.3,-2.7 c34.6,0 66.4,0.9 122.6,2.7 c7.5,-3.6 8.4,-20 1.9,-26.4 L4052.8,599.4 c-32.7,-3.6 -36.5,-13.7 -36.5,-81.1 V393.4 c0,-44.7 5.6,-65.6 27.1,-65.6 c5.6,0 21.5,1.8 44.9,17.3 a48,48 0 0 0 25.3,7.3 c25.3,0 52.4,-17.3 52.4,-52.9 zM3836.7,589.4 c1.9,-10 -3.7,-17.3 -12.2,-18.2 c-15,10 -26.2,16.4 -44.9,16.4 c-59.9,0 -68.3,-51.1 -68.3,-108.5 V338.7 c0,-29.2 0.9,-31 17.8,-31 h88.9 c7.5,-4.5 11.2,-12.8 12.2,-23.7 c0,-9.1 -1.9,-16.4 -7.5,-19.1 h-92.6 c-17.8,0 -17.8,-2.7 -17.8,-17.3 v-54.7 c-4.7,-7.3 -17.8,-10 -26.2,-4.6 c-13.1,24.6 -33.7,43.8 -51.4,56.5 c-20.6,14.6 -42.1,26.4 -73.9,38.3 c-8.4,5.5 -6.5,20.1 2.8,24.6 h32.7 c15,0 16.8,0.9 16.8,32.8 V525.6 c0,63.8 15.9,114 104.8,114 c57.1,0 100.1,-24.6 118.8,-50.1 zm-494,-252.5 c0,-26.4 22.5,-47.4 52.4,-47.4 c36.5,0 66.4,34.7 80.5,76.6 c6.5,5.5 22.5,2.7 25.3,-4.6 c0,-41 -4.7,-69.3 -14,-88.4 c-13.1,-7.3 -48.6,-18.2 -87,-18.2 c-77.6,0 -140.3,41.9 -139.4,113 c0,58.4 50.5,92.1 99.2,114.9 c32.7,15.5 63.6,37.4 63.6,71.1 c0,31.9 -23.4,51.1 -52.4,51.1 c-49.6,0 -84.2,-48.3 -101,-99.4 c-6.5,-6.4 -20.6,-5.5 -26.2,1.8 c-1.9,39.2 3.7,85.7 13.1,103 c29.9,21.9 68.3,29.2 106.7,29.2 c73.9,0 145.9,-34.6 145.9,-114 c0,-72 -53.3,-103 -103.8,-126.7 c-35.5,-16.4 -62.7,-35.6 -62.7,-62 zM3223.9,599.4 c2.8,-8.2 -3.7,-18.2 -8.4,-18.2 c-2.8,0 -15.9,10 -31.8,10 c-33.7,0 -47.7,-27.3 -44.9,-80.2 l6.6,-142.2 c3.7,-80.2 -42.1,-114 -116,-114 c-47.7,0 -115.1,31 -144.1,57.4 c-30.9,28.3 -36.5,47.4 -36.5,58.4 c0,8.2 5.6,14.6 17.8,14.6 c20.6,0 46.8,-8.2 59.9,-16.4 c10.3,-6.4 15.9,-15.5 17.8,-32.8 c3.7,-26.4 23.4,-40.1 49.6,-40.1 c45.8,0 58.9,40.1 57.1,86.6 l-0.9,23.7 c0,9.1 -2.8,17.3 -21.5,23.7 c-34.6,12.8 -70.2,25.5 -102.9,36.5 c-64.6,21.9 -77.6,52 -77.6,84.8 c0,45.6 31.8,88.4 95.4,88.4 c33.7,0 61.7,-12.8 79.5,-23.7 c14,-8.2 20.6,-12.8 25.3,-12.8 s8.4,4.6 15,10.9 c17.8,19.1 44,25.5 67.4,25.5 c29,0 74.9,-14.6 93.6,-40.1 zM3047.1,480 l-1.9,65.6 c-0.9,21.9 -11.2,43.8 -44.9,43.8 c-35.5,0 -52.4,-29.2 -52.4,-52.9 c0,-39.2 24.3,-52 50.5,-61.1 c16.8,-6.4 33.7,-10.9 41.2,-10.9 c4.7,0 7.5,5.5 7.5,15.5 zM2788.9,423.4 c0,-93.9 -58.9,-168.6 -160.9,-168.6 c-48.6,0 -103.8,33.7 -116,39.2 c-4.7,-0.9 -7.5,-6.4 -7.5,-11.8 c0,-8.2 1.9,-19.1 4.7,-35.6 c-1.9,-5.5 -7.5,-9.1 -15,-9.1 c-28.1,18.2 -84.2,43.8 -121.6,53.8 c-4.7,4.6 -4.7,15.5 -0.9,21 l11.2,7.3 c23.4,16.4 23.4,23.7 23.4,64.7 v344.5 c0,67.5 -3.7,77.5 -35.5,82.1 l-24.3,2.7 c-6.5,6.4 -5.6,22.8 1.9,26.4 c37.4,-1.8 73.9,-2.7 104.8,-2.7 c34.6,0 71.1,0.9 119.8,2.7 c7.5,-3.6 8.4,-20.1 1.9,-26.4 l-33.7,-3.6 c-32.7,-3.6 -36.5,-13.7 -36.5,-81.1 V661.4 c0,-18.2 5.6,-23.7 14,-25.5 c8.4,1.8 30,3.6 41.2,3.6 c137.5,0 229.2,-89.3 229.2,-216.1 zM2684.1,453.6 c0,83.9 -35.5,149.5 -100.1,149.5 c-14,0 -37.4,-8.2 -49.6,-18.2 c-19.6,-16.4 -29.9,-30.1 -29.9,-58.3 V387.9 c0,-38.3 2.8,-53.8 10.3,-62 c11.2,-10.9 29,-18.2 50.5,-18.2 c73,0 118.8,59.3 118.8,145.9 zm-377.9,-10.9 c0,-118.5 -91.7,-187.8 -197.4,-187.8 c-109.4,0 -204.9,76.6 -204.9,198.7 c0,119.4 89.8,186 197.4,186 c111.3,0 204.9,-67.5 204.9,-196.9 zm-110.4,15.5 c0,70.2 -18.7,145 -83.3,145 c-67.4,0 -98.2,-80.2 -98.2,-163.2 c0,-101.2 37.4,-148.6 85.1,-148.6 c69.2,0 96.4,90.3 96.4,166.8 zM1885.1,299.5 c0,-23.7 -18.7,-44.7 -51.5,-44.7 c-31.8,0 -62.7,27.4 -91.7,47.4 c-5.6,0 -9.3,-4.6 -9.3,-10.9 c0,-8.2 0.9,-23.7 1.9,-41 c-1.9,-5.5 -7.5,-8.2 -13.1,-8.2 c-28.1,16.4 -77.6,36.5 -117.9,49.2 c-3.7,4.6 -3.7,17.3 -0.9,21 l11.2,6.4 C1637.1,332.3 1637.1,343.3 1637.1,384.3 v134 c0,67.5 -3.7,77.5 -35.5,82 l-16.8,2.7 c-6.6,6.4 -5.6,22.8 1.9,26.4 c35.6,-1.8 66.4,-2.7 97.3,-2.7 c34.6,0 66.4,0.9 122.6,2.7 c7.5,-3.6 8.4,-20 1.9,-26.4 L1771.9,599.4 c-32.7,-3.6 -36.5,-13.7 -36.5,-81.1 V393.4 c0,-44.7 5.6,-65.6 27.1,-65.6 c5.6,0 21.5,1.8 44.9,17.3 a48,48 0 0 0 25.3,7.3 c25.3,0 52.4,-17.3 52.4,-52.9 zM1547.3,583 c-13.1,3.7 -27.1,6.4 -40.2,6.4 c-22.4,0 -23.4,-45.6 -23.4,-96.6 V340.5 c0,-33.7 0.9,-60.2 2.8,-77.5 c-0.9,-4.6 -4.7,-7.3 -9.3,-8.2 c-18.7,9.1 -84.2,15.5 -146.9,16.4 c-7.5,3.6 -7.5,20.1 -0.9,24.6 l15,4.6 c35.6,10 41.2,14.6 41.2,72.9 V511 c0,33.7 -1.9,42 -11.2,51.1 c-15.9,14.6 -40.2,22.8 -61.7,22.8 c-66.4,0 -76.7,-50.1 -76.7,-103.9 V340.5 c0,-44.7 0.9,-66.5 2.8,-77.5 c-0.9,-4.6 -4.7,-7.3 -9.3,-8.2 c-20.6,7.3 -73.9,15.5 -130,16.4 c-7.5,2.7 -7.5,19.1 -1.9,23.7 l13.1,3.7 c23.4,7.3 27.1,13.7 27.1,77.5 V518.3 c0,75.7 27.1,121.3 111.3,121.3 c46.8,0 87.9,-21 127.2,-43.8 c5.6,0 8.4,2.7 9.4,10 c0.9,9.1 -0.9,22.8 -2.8,33.7 c0.9,4.6 3.7,8.2 8.4,9.1 c40.2,-18.2 112.3,-30.1 153.4,-34.6 c12.2,-7.3 10.3,-26.4 2.8,-31 zM800.8,422.6 c0,-10.9 1.9,-11.8 19.7,-11.8 h161.9 c37.4,0 58.9,-3.6 64.6,-11.9 c3.7,-7.3 4.7,-12.8 4.7,-21 c0,-79.3 -71.1,-123.1 -140.3,-123.1 c-125.4,0 -197.4,99.4 -197.4,202.4 c0,103.9 72,182.3 180.6,182.3 c57.1,0 126.3,-27.3 158.1,-100.3 c-0.9,-8.2 -11.2,-17.3 -20.6,-14.6 c-21.5,33.7 -52.4,45.6 -89.8,45.6 c-83.3,0 -141.3,-65.6 -141.3,-147.7 zm7.5,-54.7 c0,-19.1 29,-78.4 91.7,-78.4 c40.2,0 61.7,26.4 61.7,59.3 c0,8.2 -3.7,15.5 -9.3,19.1 c-6.5,3.7 -18.7,6.4 -45.8,6.4 h-85.1 c-11.2,0 -13.1,-2.7 -13.1,-6.4 zM560.5,460.9 a305.4,305.4 0 0 0 -154.7,54.8 h0 A305.4,305.4 0 0 0 301.4,642.4 A305.4,305.4 0 0 0 456.1,587.6 h0 a305.5,305.5 0 0 0 104.4,-126.7 zM446.3,380.1 A305.4,305.4 0 0 0 527.1,237.2 a307.1,307.1 0 0 0 -223.7,223.7 a305.3,305.3 0 0 0 142.9,-80.8 zM280.2,316.4 a307.2,307.2 0 0 0 0,-316.3 a307.1,307.1 0 0 0 0,316.4 zM256.9,460.9 A307.1,307.1 0 0 0 33.2,237.2 A305.4,305.4 0 0 0 114.1,380.1 h0 a305.4,305.4 0 0 0 142.9,80.8 zm-102.2,54.8 a305.4,305.4 0 0 0 -154.7,-54.8 A307.1,307.1 0 0 0 259.1,642.4 A305.4,305.4 0 0 0 154.7,515.7 z"/><path d="M4738.3,290.7 a39.7,39.7 0 0 0 -8.9,-13.1 a42.5,42.5 0 0 0 -59.1,0 a40.4,40.4 0 0 0 -9,13.1 a39.2,39.2 0 0 0 -3.4,16.5 a39.9,39.9 0 0 0 3.4,16.6 a41.6,41.6 0 0 0 9,13.3 a40.3,40.3 0 0 0 13.4,8.7 a42.6,42.6 0 0 0 32.4,0 a39.9,39.9 0 0 0 13.4,-8.7 a40.9,40.9 0 0 0 8.9,-13.3 a40,40 0 0 0 3.4,-16.6 a39.2,39.2 0 0 0 -3.4,-16.5 M4731.6,321.4 a37,37 0 0 1 -7.4,11.4 a34.1,34.1 0 0 1 -10.9,7.6 a33.6,33.6 0 0 1 -13.6,2.7 a34,34 0 0 1 -13.6,-2.7 a34.6,34.6 0 0 1 -11,-7.5 A33.9,33.9 0 0 1 4668.1,321.4 a38.9,38.9 0 0 1 0,-28.2 a34,34 0 0 1 31.8,-21.4 a32.8,32.8 0 0 1 13.6,2.7 a32.4,32.4 0 0 1 10.9,7.5 a36.2,36.2 0 0 1 7.4,11.1 a40.7,40.7 0 0 1 0,28.2 "/><path d="M4715.9,306.6 c2.4,-2 3.7,-5.3 3.7,-9.7 s-1.4,-8.1 -4.1,-10.4 s-7.1,-3.5 -13,-3.5 h-18.7 v48.8 h7.5 v-21 h8 l13.3,21 h8.1 l-13.9,-21.5 a16.9,16.9 0 0 0 9.1,-3.7 m-16.8,-1.9 h-7.9 V289 h10.1 a35.5,35.5 0 0 1 3.8,0.3 a12.1,12.1 0 0 1 3.4,1.1 a7.1,7.1 0 0 1 2.5,2.3 a6.7,6.7 0 0 1 0.9,3.8 a7.7,7.7 0 0 1 -1.1,4.6 A5.2,5.2 0 0 1 4708.1,303.4 a11.7,11.7 0 0 1 -4.1,1.1 c-1.6,0.1 -3.2,0.2 -4.9,0.2 "/></svg></div>
+ <div><h1>Resultados Meta Ads — Europastry</h1><div class="sub">Cuenta: Europastry · Datos vía Windsor.ai</div></div>
+ <div class="pill" id="pillUpd"><i></i></div>
+</header>
+<div class="filters" id="filtersBox" style="margin-top:14px"><div class="f"><label>Tipo de campaña</label><div class="seg" id="typeSeg"><button data-t="leads" class="on">Leads</button><button data-t="trafico">Tráfico (perfil IG)</button><button data-t="alcance">Alcance</button><button data-t="engagement">Engagement</button></div></div>
+ <div class="f"><label>País</label><select id="country"><option value="all">Todos</option><option value="ES">España</option><option value="PT">Portugal</option></select></div>
+ <div class="f" id="fPeriod"><label>Periodo</label><select id="preset"><option value="30d">Últimos 30 días</option><option value="14d">Últimos 14 días</option><option value="mes">Mes actual</option><option value="pasado">Mes pasado</option><option value="year">Todo el año</option><option value="custom">Fecha personalizada</option></select></div>
+ <div class="f" id="fCustom" style="display:none"><label>Desde / hasta</label><input type="date" id="dFrom" > <input type="date" id="dTo"></div>
+ <div class="f" id="fStatus"><label>Estado</label><select id="status"><option value="all">Todos</option><option value="on">Activo</option><option value="off">Pausado</option></select></div>
+ <div class="f" id="fCamp" style="display:none"><label>Campañas</label><details class="ms"><summary id="campSum">Todas las campañas</summary><div class="menu" id="campMenu"></div></details></div>
+ <div class="f" id="fQ"><label>Buscar</label><input type="search" id="q" placeholder="Nombre…"></div>
+</div>
+<div id="kpis"></div>
+<div class="tabs" id="tabs">
+ <button class="tab on" data-tab="mensual">Mensual</button><button class="tab" data-tab="semanal">Semanal</button><button class="tab" data-tab="diario">Diario</button><button class="tab" data-tab="campanas">Campañas</button><button class="tab" data-tab="creas">Creatividades</button><button class="tab" data-tab="plat">Plataformas</button><button class="tab" data-tab="demo">Demografía</button><button class="tab" data-tab="ins">Insights</button>
+</div>
+<div id="view"></div>
+</div>
+<div id="modal"><div class="m"><img id="mimg"><div id="mname" style="margin-top:8px;font-weight:600"></div><a id="mlink" target="_blank" rel="noopener">Ver vista previa del anuncio ↗</a></div></div>
+<script>
+const DATA=__DATA__;
+const LAST=DATA.updated;const FIRST=DATA.D.reduce((m,r)=>r[0]<m?r[0]:m,LAST);
+const TH={freq:3,hook:25,hold:20,minImp:1000,minClicks:10};
+const eur=(v,d=2)=>v==null||!isFinite(v)?'–':new Intl.NumberFormat('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d}).format(v)+' €';
+const num=(v,d=0)=>v==null||!isFinite(v)?'–':new Intl.NumberFormat('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d}).format(v);
+const pct=(v,d=2)=>v==null||!isFinite(v)?'–':new Intl.NumberFormat('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d}).format(v*100)+' %';
+const dm=d=>d?d.slice(8)+'/'+d.slice(5,7)+'/'+d.slice(0,4):d;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const campById=Object.fromEntries(DATA.camps.map(c=>[c.id,c]));
+const setById=Object.fromEntries(DATA.adsets.map(c=>[c.id,c]));
+const ads=DATA.ads;
+const on=x=>x==='ACTIVE';
+// D row: [date,adIdx,spend,imp,lc,leads,pv,fol,v3,thru]
+const KEYS=['spend','imp','lc','leads','pv','fol','v3','thru','eng','react','comm','share','save'];
+const zero=()=>Object.fromEntries(KEYS.map(k=>[k,0]));
+function add(a,r){for(let i=0;i<KEYS.length;i++)a[KEYS[i]]+=(r[2+i]||0);return a}
+const S={country:'all',type:'leads',tab:'mensual',preset:'30d',status:'all',q:'',camps:null,sort:{k:null,d:-1},open:{}};
+S.camps=new Set(DATA.camps.map(c=>c.id));
+const addDays=(s,n)=>{const d=new Date(s+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const MES_L=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const fmtL=d=>(+d.slice(8))+' '+MES_L[+d.slice(5,7)-1]+' '+d.slice(0,4);
+const dms=d=>d.slice(8)+'/'+d.slice(5,7);const dmy=d=>dms(d)+'/'+d.slice(0,4);
+const mStart=LAST.slice(0,7)+'-01';const pmEnd=addDays(mStart,-1);const pmStart=pmEnd.slice(0,7)+'-01';const yStart=LAST.slice(0,4)+'-01-01';
+function range(){
+ if(S.preset==='30d')return[addDays(LAST,-29),LAST,'w30'];
+ if(S.preset==='14d')return[addDays(LAST,-13),LAST,'w14'];
+ if(S.preset==='mes')return[mStart,LAST,'mtd'];
+ if(S.preset==='pasado')return[pmStart,pmEnd,'pm'];
+ if(S.preset==='year')return[yStart,LAST,'year'];
+ let f=document.getElementById('dFrom').value||FIRST,t=document.getElementById('dTo').value||LAST;if(f>t)[f,t]=[t,f];return[f,t,null];
+}
+const ctry=c=>/PORTUGAL/i.test(c.name)?'PT':'ES';
+const typeRows=(cn)=>{cn=cn||S.country;return DATA.D.filter(r=>{const c=campById[ads[r[1]].c];return c.type===S.type&&(cn==='all'||ctry(c)===cn)})};
+// ---------- reach lookups (alcance único exacto de Meta por campaña y periodo)
+const RI={d:{},w:{},m:{}};DATA.RT.d.forEach(x=>RI.d[x[0]+'|'+x[1]]=x[2]);DATA.RT.w.forEach(x=>RI.w[x[0]+'|'+x[1]]=x[2]);DATA.RT.m.forEach(x=>RI.m[x[0]+'|'+x[1]]=x[2]);
+const TIPSUM='Suma del alcance único de cada campaña. Si una misma persona ve varias campañas se cuenta varias veces: el alcance real es algo menor (≤) y la frecuencia real algo mayor (≥).';
+const TIPCUSTOM='Estimación para un periodo personalizado: suma del alcance exacto de los meses, semanas (dom–sáb) o días completos que lo forman. Una persona vista en varios tramos se cuenta varias veces: el alcance real es menor (≤) y la frecuencia real mayor (≥).';
+const selIdx=()=>DATA.camps.map((c,i)=>i).filter(i=>{const c=DATA.camps[i];return c.type===S.type&&(S.country==='all'||ctry(c)===S.country)});
+function sumReach(mode,key,idxs){let s=0,n=0;idxs.forEach(i=>{const v=RI[mode][i+'|'+key];if(v){s+=v;n++}});return n?{reach:s,n}:null}
+function yearSum(idxs){const L=(DATA.reach.year||{}).campaign||[];let s=0,n=0;idxs.forEach(i=>{const x=L.find(y=>y[0]===DATA.camps[i].id);if(x&&x[1]){s+=x[1];n++}});return n?{reach:s,n}:null}
+function mkR(s,x,approx,tip){return x&&x.reach?{reach:x.reach,freq:s.imp/x.reach,approx:!!(approx||x.n>1),tip:tip||TIPSUM}:null}
+function monthEnd(d){const x=new Date(d.slice(0,7)+'-01T00:00:00Z');x.setUTCMonth(x.getUTCMonth()+1);x.setUTCDate(0);return x.toISOString().slice(0,10)}
+function tileReach(idx,f,t){let d=f,sum=0,n=0;
+ while(d<=t){if(n>=7)return null;let ty,key,end;const m=d.slice(0,7),me=monthEnd(d),mEff=me>LAST?LAST:me,dow=new Date(d+'T00:00:00Z').getUTCDay();
+  if(d.slice(8)==='01'&&mEff<=t){ty='m';key=m;end=mEff}
+  else if(dow===0&&addDays(d,6)<=t){ty='w';key=d;end=addDays(d,6)}
+  else if(d==='2026-01-01'&&t>='2026-01-03'){ty='w';key='2025-12-28';end='2026-01-03'}
+  else{ty='d';key=d;end=d}
+  sum+=RI[ty][idx+'|'+key]||0;n++;d=addDays(end,1)}
+ return sum?{reach:sum,n}:null}
+// metric definitions
+const M={
+ spend:{l:'Inversión',f:s=>s.spend,fmt:v=>eur(v,0)},
+ imp:{l:'Impresiones',f:s=>s.imp,fmt:v=>num(v)},
+ reach:{l:'Alcance',tip:'Personas únicas alcanzadas. Exacto por campaña; con varias campañas es una suma (≤) porque una persona puede verse en más de una.',f:(s,r)=>r?r.reach:null,fmt:v=>num(v)},
+ cpm:{l:'CPM',f:s=>s.imp?s.spend/s.imp*1000:null,fmt:v=>eur(v)},
+ cpc:{l:'CPC enlace',tip:'Inversión / clics en el enlace',f:s=>s.lc?s.spend/s.lc:null,fmt:v=>eur(v)},
+ ctr:{l:'CTR enlace',tip:'Clics en el enlace / impresiones',f:s=>s.imp?s.lc/s.imp:null,fmt:v=>pct(v)},
+ cr:{l:'CR Lead',tip:'Leads / clics en el enlace',f:s=>s.lc?s.leads/s.lc:null,fmt:v=>pct(v)},
+ leads:{l:'Leads',f:s=>s.leads,fmt:v=>num(v)},
+ cpl:{l:'CPL',f:s=>s.leads?s.spend/s.leads:null,fmt:v=>eur(v)},
+ pv:{l:'Visitas perfil IG',f:s=>s.pv,fmt:v=>num(v)},
+ fol:{l:'Seguidores nuevos (paid)',tip:'Cuentas que empezaron a seguir el perfil de IG tras interactuar con el anuncio (Meta, desde 07/2025)',f:s=>s.fol,fmt:v=>num(v)},
+ cps:{l:'Coste / seguidor',f:s=>s.fol?s.spend/s.fol:null,fmt:v=>eur(v)},
+ unf:{l:'Pérdida seguidores',tip:'Meta no la entrega por campaña. Requiere conectar la cuenta de Instagram de Europastry en Windsor (dato a nivel de cuenta).',f:()=>null,fmt:()=>'n/d'},
+ freq:{l:'Frecuencia',tip:'Impresiones / alcance. Con varias campañas es un mínimo (≥) porque el alcance es una suma.',f:(s,r)=>r?r.freq:null,fmt:v=>num(v,2)},
+ cpr:{l:'Coste / 1.000 alcanzados',tip:'Inversión / alcance × 1.000 (coste por 1.000 personas únicas)',f:(s,r)=>r&&r.reach?s.spend/r.reach*1000:null,fmt:v=>eur(v)},
+ eng:{l:'Interacciones',tip:'Interacciones con la publicación (incluye reproducciones de vídeo, reacciones, comentarios, compartidos y guardados)',f:s=>s.eng,fmt:v=>num(v)},
+ soc:{l:'Interacc. sociales',tip:'Reacciones + comentarios + compartidos + guardados (sin reproducciones de vídeo)',f:s=>s.react+s.comm+s.share+s.save,fmt:v=>num(v)},
+ cpso:{l:'Coste / interacc. social',f:s=>(s.react+s.comm+s.share+s.save)?s.spend/(s.react+s.comm+s.share+s.save):null,fmt:v=>eur(v)},
+ cpe:{l:'Coste / interacción',f:s=>s.eng?s.spend/s.eng:null,fmt:v=>eur(v,3)},
+ er:{l:'Engagement rate',tip:'Interacciones / impresiones',f:s=>s.imp?s.eng/s.imp:null,fmt:v=>pct(v)},
+ react:{l:'Reacciones',f:s=>s.react,fmt:v=>num(v)},
+ comm:{l:'Comentarios',f:s=>s.comm,fmt:v=>num(v)},
+ share:{l:'Compartidos',f:s=>s.share,fmt:v=>num(v)},
+ save:{l:'Guardados',f:s=>s.save,fmt:v=>num(v)},
+ tp:{l:'ThruPlays',tip:'Reproducciones de vídeo completas o de al menos 15 s',f:s=>s.thru,fmt:v=>num(v)},
+ ctp:{l:'Coste / ThruPlay',f:s=>s.thru?s.spend/s.thru:null,fmt:v=>eur(v,3)},
+ hook:{l:'Hook rate',tip:'Visualizaciones de 3 s / impresiones (solo vídeo)',f:s=>s.v3>0&&s.imp?s.v3/s.imp:null,fmt:v=>pct(v,1)},
+ hold:{l:'Hold rate',tip:'ThruPlays (≥15 s) / visualizaciones de 3 s (solo vídeo)',f:s=>s.v3>0?s.thru/s.v3:null,fmt:v=>pct(v,1)}
+};
+const COLS={leads:['spend','imp','reach','cpm','cpc','ctr','cr','leads','cpl','freq'],trafico:['spend','imp','reach','cpm','cpc','ctr','pv','fol','cps','unf','freq'],alcance:['spend','imp','reach','cpm','cpr','freq','ctr','tp','ctp','pv'],engagement:['spend','imp','reach','cpm','eng','cpe','er','soc','cpso','react','comm','share','save','tp','ctp','freq']};
+const BAD_UP=new Set(['cpm','cpc','cpl','cps','cpr','cpe','cpso','ctp']);
+function cell(k,s,r,extra){
+ const m=M[k];let v=m.f(s,r);let cls='';
+ if(v==null&&k!=='unf'&&(k==='reach'||k==='freq'||k==='cpr'||k==='hook'||k==='hold'))return '<td class="na">'+(k==='hook'||k==='hold'?'n/a':'n/d')+'</td>';
+ if(k==='unf')return '<td class="na" title="'+esc(m.tip)+'">n/d</td>';
+ if(k==='freq'&&v>=TH.freq)cls='amb';
+ if(k==='hook'&&v!=null&&v*100<TH.hook)cls='red';
+ if(k==='hold'&&v!=null&&v*100<TH.hold)cls='amb';
+ let pre='';if(r&&r.approx&&(k==='reach'||k==='freq'||k==='cpr'))pre=k==='reach'?'≤ ':'≥ ';
+ return '<td class="'+cls+'"'+(pre?' title="'+esc(r.tip||TIPSUM)+'"':'')+'>'+pre+m.fmt(v)+'</td>';
+}
+const head=(keys)=>keys.map(k=>'<th data-k="'+k+'" title="'+esc(M[k].tip||'')+'">'+M[k].l+(S.sort.k===k?(S.sort.d<0?' ▼':' ▲'):'')+'</th>').join('');
+// ---------- KPI cards (last 7 days vs previous)
+function kpiCards(){
+ const rows=typeRows();const e=LAST,s7=addDays(e,-6),p7e=addDays(e,-7),p7s=addDays(e,-13);
+ let a=zero(),b=zero();
+ rows.forEach(r=>{if(r[0]>=s7&&r[0]<=e)add(a,r);else if(r[0]>=p7s&&r[0]<=p7e)add(b,r)});
+ const ks={leads:['spend','leads','cpl','ctr','cpc','cr','reach','freq'],trafico:['spend','pv','fol','cps','cpc','ctr','reach','freq'],alcance:['spend','imp','cpm','reach','freq','cpr','ctr','tp','ctp'],engagement:['spend','eng','soc','cpso','er','tp','reach','freq']}[S.type];
+ const idxs=selIdx(),ids=idxs.map(i=>DATA.camps[i].id);const sr=o=>{let s=0,n=0;ids.forEach(id=>{if(o&&o[id]){s+=o[id];n++}});return n?{reach:s,n}:null};let rA=null,rB=null;
+ const fmtD=d=>{const [y,m,dd]=d.split('-');return dd+'/'+m+'/'+y};
+ let cap,noCmp=false;
+ if(a.spend===0&&b.spend===0){
+  if(!rows.length)return '<div class="range">Sin datos para este tipo de campaña.</div>';
+  a=zero();rows.forEach(r=>add(a,r));const ds=rows.map(r=>r[0]).sort();noCmp=true;rA=mkR(a,yearSum(idxs));
+  cap='Sin actividad en los últimos 14 días (campañas pausadas). Mostrando el total del periodo con datos: '+fmtD(ds[0])+' – '+fmtD(ds[ds.length-1])
+ } else {cap=fmtD(s7)+' – '+fmtD(e)+' vs. periodo anterior ('+fmtD(p7s)+' – '+fmtD(p7e)+')';rA=mkR(a,sr(DATA.R7.cur));rB=mkR(b,sr(DATA.R7.prv))}
+ let h='';
+ ks.forEach(k=>{const v=M[k].f(a,rA),p=M[k].f(b,rB);let d='';const nt=(k==='reach'||k==='freq');
+  if(!noCmp&&v!=null&&p){const ch=(v-p)/p;const bad=BAD_UP.has(k)?ch>0:ch<0;d='<span class="'+(nt||Math.abs(ch)<0.0005?'neu':bad?'bad':'good')+'">'+(ch>0?'+':'')+num(ch*100,2)+' %</span>'}
+  const ap=nt&&rA&&rA.approx;
+  h+='<div class="kpi"'+(ap?' title="'+esc(TIPSUM)+'"':'')+'><div class="l">'+M[k].l+'</div><div class="v">'+(ap&&v!=null?(k==='reach'?'≤ ':'≥ '):'')+(v==null&&nt?'n/d':M[k].fmt(v))+'</div><div class="d">'+d+'</div></div>'});
+ return '<div class="range">'+cap+'</div><div class="kpis">'+h+'</div>';
+}
+// ---------- country comparison
+function countryCompare(){
+ if(S.country!=='all')return '';
+ const cols=COLS[S.type].filter(k=>!['reach','freq','cpr','unf'].includes(k));
+ const win=[['Últimos 30 días',addDays(LAST,-29),LAST],['Todo '+LAST.slice(0,4),yStart,LAST]];
+ let body='',any=false;
+ win.forEach(([lab,f,t])=>{const g={ES:zero(),PT:zero()};
+  typeRows('all').forEach(r=>{if(r[0]>=f&&r[0]<=t)add(g[ctry(campById[ads[r[1]].c])],r)});
+  if(!(g.ES.spend>0&&g.PT.spend>0))return;any=true;
+  body+='<tr class="camp"><td colspan="'+(cols.length+1)+'" style="text-align:left">'+lab+'</td></tr>';
+  [['España','ES'],['Portugal','PT']].forEach(([n,k])=>{body+='<tr><td>'+n+'</td>'+cols.map(c=>cell(c,g[k],null)).join('')+'</tr>'});
+  body+='<tr class="tot"><td>Portugal vs. España</td>'+cols.map(c=>{const a=M[c].f(g.PT),b=M[c].f(g.ES);if(a==null||!b)return '<td class="na">–</td>';const ch=(a-b)/b;const bad=BAD_UP.has(c)?ch>0:ch<0;const rate=['cpm','cpc','ctr','cr','cpl','cps','cpe','er','ctp','cpso'].includes(c);return '<td class="'+(!rate||Math.abs(ch)<0.005?'neu':bad?'bad':'good')+'">'+(ch>0?'+':'')+num(ch*100,1)+' %</td>'}).join('')+'</tr>';
+ });
+ if(!any)return '';
+ return '<div class="box"><h3>Comparativa España vs. Portugal <span>(tipo de campaña seleccionado)</span></h3><table><thead><tr><th style="cursor:default">País</th>'+cols.map(c=>'<th style="cursor:default" title="'+esc(M[c].tip||'')+'">'+M[c].l+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table><div class="foot">País según la campaña (cada campaña se entrega >99,9 % en un único país). En la última fila, las métricas de eficiencia (CPM, CPC, CTR, CR, CPL…) van en verde si Portugal rinde mejor que España y en rojo si peor; los volúmenes (inversión, impresiones, leads) no se colorean porque dependen del presupuesto.</div></div>';
+}
+// ---------- time tables
+function weekKey(d){const x=new Date(d+'T00:00:00Z');return addDays(d,-x.getUTCDay())}
+function timeView(mode){
+ const rows=typeRows();const g={};
+ rows.forEach(r=>{let k=mode==='mensual'?r[0].slice(0,7):mode==='semanal'?weekKey(r[0]):r[0];(g[k]=g[k]||zero());add(g[k],r)});
+ const keys=Object.keys(g).sort();const MN=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+ const lab=k=>{if(mode==='mensual')return MN[+k.slice(5)-1]+' '+k.slice(0,4);if(mode==='semanal'){const e=addDays(k,6);const f=d=>d.slice(8)+'/'+d.slice(5,7);const k0=k<FIRST?FIRST:k;return f(k0)+' – '+f(e>LAST?LAST:e)+((e>LAST||k<FIRST)?' (parcial)':'')}return k.slice(8)+'/'+k.slice(5,7)+'/'+k.slice(0,4)};
+ const cols=COLS[S.type];const tot=zero();keys.forEach(k=>KEYS.forEach(x=>tot[x]+=g[k][x]));
+ const chartKey={leads:'leads',trafico:'fol',alcance:'imp',engagement:'eng'}[S.type];
+ const idxs=selIdx(),mk={mensual:'m',semanal:'w',diario:'d'}[mode];
+ let body=keys.slice().reverse().map(k=>{const rr=mkR(g[k],sumReach(mk,k,idxs));return '<tr><td>'+lab(k)+'</td>'+cols.map(c=>cell(c,g[k],rr)).join('')+'</tr>'}).join('');
+ body+='<tr class="tot"><td>Total</td>'+cols.map(c=>cell(c,tot,mkR(tot,yearSum(idxs)))).join('')+'</tr>';
+ const ttl={mensual:'Desglose mensual',semanal:'Desglose semanal',diario:'Desglose diario'}[mode];
+ return countryCompare()+chart(keys,g,lab,chartKey)+'<div class="box"><h3>'+ttl+' <span>('+fmtL(FIRST)+' – '+fmtL(LAST)+')</span></h3><table><thead><tr><th style="cursor:default">'+({mensual:'Mes',semanal:'Semana',diario:'Día'}[mode])+'</th>'+cols.map(c=>'<th style="cursor:default" title="'+esc(M[c].tip||'')+'">'+M[c].l+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table><div class="foot">CPC y CTR calculados sobre clics en el enlace. CR Lead = leads / clics en el enlace. Alcance y frecuencia: Meta calcula el alcance único de cada campaña para cada día, semana (dom–sáb) o mes, y aquí se suma entre las campañas seleccionadas (≤ y ≥ cuando son varias: una persona que ve dos campañas cuenta dos veces). No se puede sumar entre periodos, por eso cada fila es un alcance independiente. Las semanas van de domingo a sábado, como las de Meta. Pérdida de seguidores: no disponible por campaña en Meta; requiere conectar la cuenta de Instagram en Windsor.</div></div>';
+}
+function chart(keys,g,lab,ck){
+ if(!keys.length)return '';let ks=keys;if(ks.length>60)ks=ks.slice(-60);
+ const W=1000,H=210,pl=46,pr=46,pt=14,pb=26,n=ks.length;
+ const mx1=Math.max(...ks.map(k=>g[k].spend))||1,mx2=Math.max(...ks.map(k=>g[k][ck]))||1;
+ const bw=(W-pl-pr)/n;let bars='',pts=[],lbl='';
+ ks.forEach((k,i)=>{const h=(g[k].spend/mx1)*(H-pt-pb);const x=pl+i*bw;bars+='<rect x="'+(x+bw*.15)+'" y="'+(H-pb-h)+'" width="'+bw*.7+'" height="'+h+'" fill="#cfd9cf"><title>'+lab(k)+' · '+eur(g[k].spend,0)+'</title></rect>';
+  pts.push((x+bw/2)+','+(H-pb-(g[k][ck]/mx2)*(H-pt-pb)));
+  if(n<=14||i%Math.ceil(n/12)===0)lbl+='<text x="'+(x+bw/2)+'" y="'+(H-8)+'" font-size="10" text-anchor="middle" fill="#6f7a72">'+esc(lab(k).replace(' (parcial)',''))+'</text>'});
+ return '<div class="box"><h3>Evolución: inversión (barras) vs. '+({leads:'leads',fol:'seguidores nuevos',imp:'impresiones',eng:'interacciones'}[ck])+' (línea)</h3><svg viewBox="0 0 '+W+' '+H+'" width="100%"><text x="4" y="12" font-size="10" fill="#6f7a72">'+eur(mx1,0)+'</text><text x="'+(W-4)+'" y="12" font-size="10" text-anchor="end" fill="#1f4a33">'+num(mx2)+'</text>'+bars+'<polyline fill="none" stroke="#1f4a33" stroke-width="2" points="'+pts.join(' ')+'"/>'+lbl+'</svg></div>';
+}
+// ---------- campaigns & adsets
+function reachFor(level,id,key,f,t,s){if(!key){if(level==='campaign'&&f&&s){const i=DATA.camps.findIndex(c=>c.id===id);const x=i<0?null:tileReach(i,f,t);if(!x)return null;return {reach:x.reach,freq:s.imp/x.reach,approx:x.n>1,tip:TIPCUSTOM}}return null}const L=DATA.reach[key]&&DATA.reach[key][level];if(!L)return null;const x=L.find(y=>y[0]===id);return x?{reach:x[1],freq:x[2]}:null}
+function statusOK(st){return S.status==='all'||(S.status==='on'?on(st):!on(st))}
+const stPill=st=>'<span class="st '+(on(st)?'on':'')+'">'+(on(st)?'Activo':'Pausado')+'</span>';
+function filteredRows(){const [f,t,key]=range();return{rows:typeRows().filter(r=>r[0]>=f&&r[0]<=t),key,f,t}}
+function sortList(list,fn){if(!S.sort.k)return list.sort((a,b)=>fn(b).spend-fn(a).spend);const m=M[S.sort.k];return list.sort((a,b)=>{const x=m.f(fn(a).s,fn(a).r),y=m.f(fn(b).s,fn(b).r);return ((x==null?-1e18:x)-(y==null?-1e18:y))*S.sort.d})}
+function campView(){
+ const {rows,key,f:rf,t:rt0}=filteredRows();const cols=COLS[S.type];
+ const byC={},byS={};
+ rows.forEach(r=>{const a=ads[r[1]];(byC[a.c]=byC[a.c]||zero());add(byC[a.c],r);(byS[a.s]=byS[a.s]||zero());add(byS[a.s],r)});
+ const q=S.q.toLowerCase();
+ let cl=DATA.camps.filter(c=>c.type===S.type&&(S.country==='all'||ctry(c)===S.country)&&byC[c.id]&&statusOK(c.st)&&(!q||c.name.toLowerCase().includes(q)||DATA.adsets.some(s=>s.c===c.id&&byS[s.id]&&s.name.toLowerCase().includes(q)))).map(c=>({c,s:byC[c.id],r:reachFor('campaign',c.id,key,rf,rt0,byC[c.id]),spend:byC[c.id].spend}));
+ sortList(cl,x=>({s:x.s,r:x.r,spend:x.spend}));
+ const tot=zero();let html='';
+ cl.forEach(x=>{KEYS.forEach(k=>tot[k]+=x.s[k]);const o=S.open[x.c.id];
+  html+='<tr class="camp"><td><span class="arrow" data-o="'+x.c.id+'">'+(o?'▾':'▸')+'</span>'+esc(x.c.name)+' '+stPill(x.c.st)+'</td>'+cols.map(k=>cell(k,x.s,x.r)).join('')+'</tr>';
+  if(o){let sl=DATA.adsets.filter(s=>s.c===x.c.id&&byS[s.id]&&statusOK(s.st)).map(s=>({s:byS[s.id],r:reachFor('adset',s.id,key),spend:byS[s.id].spend,a:s}));sortList(sl,y=>y);
+   sl.forEach(y=>{const dim=(y.s.imp<TH.minImp||y.s.lc<TH.minClicks)?' dim':'';html+='<tr class="adset'+dim+'"><td>'+esc(y.a.name)+' '+stPill(y.a.st)+'</td>'+cols.map(k=>cell(k,y.s,y.r)).join('')+'</tr>'})}
+ });
+ if(!cl.length)return '<div class="box empty">Sin datos para estos filtros.'+(S.type==='alcance'||S.type==='engagement'?' Estas campañas solo tuvieron actividad en ene–feb 2026: prueba el periodo «Todo el año» y el año correspondiente.':'')+'</div>';
+ const rTot=cl.length&&cl.every(x=>x.r)?mkR(tot,{reach:cl.reduce((a,x)=>a+x.r.reach,0),n:cl.length>1?2:1},cl.some(x=>x.r.approx),cl.some(x=>x.r.tip===TIPCUSTOM)?TIPCUSTOM:TIPSUM):null;
+ html+='<tr class="tot"><td>Total</td>'+cols.map(k=>cell(k,tot,rTot)).join('')+'</tr>';
+ const [f,t]=range().map(dm);
+ return '<div class="box"><h3>Desglose por campaña y adset <span>('+f+' — '+t+') · pulsa ▸ para ver los adsets</span></h3><table><thead><tr><th style="cursor:default">Campaña / Adset</th>'+head(cols)+'</tr></thead><tbody>'+html+'</tbody></table><div class="foot">Alcance y frecuencia: exactos de Meta por campaña y adset en los periodos predefinidos. En el total es la suma de las campañas (≤ / ≥). Con fecha personalizada, las campañas muestran una estimación (≤ / ≥) si el rango se puede formar con pocos meses, semanas o días completos; los adsets, n/d. Filas atenuadas: menos de 1.000 impresiones o 10 clics (ratios poco fiables). Frecuencia ≥ '+TH.freq+' en ámbar. Estado = estado efectivo en Meta.</div></div>';
+}
+// ---------- creatives
+function creaView(){
+ const {rows,key}=filteredRows();const cols=COLS[S.type].concat(['hook','hold']);
+ const byA={};rows.forEach(r=>{(byA[r[1]]=byA[r[1]]||zero());add(byA[r[1]],r)});
+ const q=S.q.toLowerCase();
+ let list=[];Object.keys(byA).forEach(i=>{const a=ads[i];const c=campById[a.c];if(c.type!==S.type||(S.country!=='all'&&ctry(c)!==S.country)||!S.camps.has(a.c)||!statusOK(a.st))return;if(q&&!a.name.toLowerCase().includes(q))return;list.push({a,s:byA[i],r:reachFor('ad',a.id,key),spend:byA[i].spend})});
+ sortList(list,x=>x);
+ if(!list.length)return '<div class="box empty">Sin datos para estos filtros.'+(S.type==='alcance'||S.type==='engagement'?' Estas campañas solo tuvieron actividad en ene–feb 2026: prueba el periodo «Todo el año» y el año correspondiente.':'')+'</div>';
+ // best / worst
+ const pk={leads:'cpl',trafico:'cps',alcance:'cpm',engagement:'cpso'}[S.type];const elig=list.filter(x=>x.s.spend>=100&&M[pk].f(x.s)!=null);
+ let best=null,worst=null;if(elig.length>=2){best=elig.reduce((a,b)=>M[pk].f(a.s)<=M[pk].f(b.s)?a:b);worst=elig.reduce((a,b)=>M[pk].f(a.s)>=M[pk].f(b.s)?a:b)}
+ const body=list.slice(0,200).map(x=>{const dim=(x.s.imp<TH.minImp||x.s.lc<TH.minClicks)?' dim':'';const fmt=x.s.v3>0?'Vídeo':'Imagen / carrusel';
+  const mark=x===best?'<span class="tag" style="background:#e0f3e6;color:#1e8a4c">mejor '+M[pk].l+'</span>':x===worst?'<span class="tag" style="background:#fbe3e0;color:#c0392b">peor '+M[pk].l+'</span>':'';
+  return '<tr class="'+dim+'"><td><div class="adn">'+(x.a.img?'<img class="thumb" src="'+x.a.img+'" data-ad="'+x.a.id+'">':'<div class="thumb"></div>')+'<div>'+esc(x.a.name)+mark+'<small>'+esc(campById[x.a.c].name)+' › '+esc(setById[x.a.s].name)+'</small><small>'+fmt+(x.a.prev?' · <a href="'+esc(x.a.prev)+'" target="_blank" rel="noopener">Ver anuncio ↗</a>':'')+'</small></div></div></td><td>'+stPill(x.a.st)+'</td>'+cols.map(k=>cell(k,x.s,x.r)).join('')+'</tr>'}).join('');
+ const [f,t]=range().map(dm);
+ return '<div class="box"><h3>Desglose por anuncio (creatividad) <span>('+f+' — '+t+') · '+list.length+' anuncios'+(list.length>200?' (mostrando 200)':'')+'</span></h3><table><thead><tr><th style="cursor:default">Anuncio</th><th style="cursor:default">Estado</th>'+head(cols)+'</tr></thead><tbody>'+body+'</tbody></table><div class="foot">Hook rate = visualizaciones de 3 s / impresiones. Interacciones = interacciones con la publicación (incluye reproducciones de vídeo). Hold rate = ThruPlays (≥15 s) / visualizaciones de 3 s. En imagen y carrusel: n/a. Hook &lt; '+TH.hook+' % en rojo; hold &lt; '+TH.hold+' % en ámbar. «Mejor/peor» se marca solo entre anuncios con ≥ 100 € de inversión. Pulsa la miniatura para ampliarla.</div></div>';
+}
+// ---------- breakdown sheets (platform / demographics)
+const DAYS=(()=>{const a=[];let d='2026-01-01';for(let i=0;i<=400;i++){a.push(d);d=addDays(d,1)}return a})();
+const BK=['spend','imp','lc','leads','pv','fol','eng','react','comm','share','save','thru'];
+const LBL={plat:{facebook:'Facebook',instagram:'Instagram',audience_network:'Audience Network',messenger:'Messenger',unknown:'Desconocida'},
+ pos:{feed:'Feed',instagram_reels:'Reels',instagram_stories:'Stories',facebook_reels:'Reels',facebook_stories:'Stories',facebook_profile_feed:'Feed del perfil',facebook_reels_overlay:'Reels overlay',search:'Búsqueda',instagram_explore_grid_home:'Explorar (home)',marketplace:'Marketplace',facebook_notification:'Notificaciones',instream_video:'Vídeo in-stream',instagram_explore:'Explorar',an_classic:'Clásico',rewarded_video:'Vídeo con recompensa',instagram_search:'Búsqueda',messenger_stories:'Stories',right_hand_column:'Columna derecha',unknown:'Desconocida'},
+ gender:{female:'Mujeres',male:'Hombres',unknown:'Desconocido'}};
+function addB(a,r){for(let i=0;i<BK.length;i++)a[BK[i]]+=(r[4+i]||0);return a}
+function bRows(arr){const [f,to]=range();return arr.filter(r=>{const dd=DAYS[r[0]];if(dd<f||dd>to)return false;const c=DATA.camps[r[1]];return c.type===S.type&&(S.country==='all'||ctry(c)===S.country)})}
+function grp(rows,kf){const g={};rows.forEach(r=>{const k=kf(r);(g[k]=g[k]||zero());addB(g[k],r)});return g}
+function bTable(title,sub,g,labelFn,order,opt){
+ opt=opt||{};let keys=Object.keys(g);
+ if(!keys.length)return '';
+ const tot=zero();keys.forEach(k=>KEYS.forEach(x=>tot[x]+=g[k][x]));
+ if(order)keys.sort((a,b)=>order(a)-order(b));else keys.sort((a,b)=>g[b].spend-g[a].spend);
+ if(opt.top&&keys.length>opt.top){const keep=keys.slice(0,opt.top);const rest=keys.slice(opt.top);const o=zero();rest.forEach(k=>KEYS.forEach(x=>o[x]+=g[k][x]));g={...g};keep.forEach(k=>k);g['__otras']=o;keys=keep.concat(['__otras'])}
+ const cols=COLS[S.type].filter(k=>k!=='unf');
+ const win=range()[2],idxs=selIdx(),RBL=(win&&DATA.RB&&DATA.RB[win]&&DATA.RB[win][opt.bk])||null;
+ const segR=(s,ks)=>{if(!RBL)return null;let sum=0;const cs=new Set();RBL.forEach(x=>{if(idxs.includes(x[0])&&ks.includes(x[1])){sum+=x[2];cs.add(x[0])}});return sum?mkR(s,{reach:sum,n:cs.size}):null};
+ const L0=win&&DATA.reach[win]&&DATA.reach[win].campaign;const totR=(()=>{if(!L0)return null;let sum=0,n=0;idxs.forEach(i=>{const x=L0.find(y=>y[0]===DATA.camps[i].id);if(x&&x[1]&&tot.spend>0){sum+=x[1];n++}});return n?mkR(tot,{reach:sum,n}):null})();
+ const pk={leads:'cpl',trafico:'cps',alcance:'cpm',engagement:'cpso'}[S.type];
+ const elig=keys.filter(k=>k!=='__otras'&&tot.spend>0&&g[k].spend/tot.spend>=0.03&&M[pk].f(g[k])!=null);
+ let best=null,worst=null;if(elig.length>=2){best=elig.reduce((a,b)=>M[pk].f(g[a])<=M[pk].f(g[b])?a:b);worst=elig.reduce((a,b)=>M[pk].f(g[a])>=M[pk].f(g[b])?a:b)}
+ const row=(lab,s,k,cls)=>'<tr class="'+(cls||'')+'"><td>'+esc(lab)+'</td><td>'+pct(tot.spend?s.spend/tot.spend:null,1)+'</td>'+cols.map(c=>{if(opt.noPv&&c==='pv')return '<td class="na" title="Meta no entrega visitas al perfil por región">n/d</td>';let h=cell(c,s,k===null?totR:segR(s,k==='__otras'?keys.filter(z=>z!=='__otras'):[k]));if(c===pk&&k===best)h=h.replace('<td class="','<td class="bst ');if(c===pk&&k===worst)h=h.replace('<td class="','<td class="wst ');return h}).join('')+'</tr>';
+ const body=keys.map(k=>row(k==='__otras'?'Resto de filas':labelFn(k),g[k],k,'')).join('')+row('Total',tot,null,'tot');
+ return '<div class="box"><h3>'+title+' <span>'+sub+'</span></h3><table><thead><tr><th style="cursor:default">'+(opt.head||'Segmento')+'</th><th style="cursor:default">% inversión</th>'+cols.map(c=>'<th style="cursor:default" title="'+esc(M[c].tip||'')+'">'+M[c].l+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table></div>';
+}
+const perLabel=()=>{const [f,to]=range();return dm(f)+' — '+dm(to)};
+const bFoot='<div class="foot">Alcance y frecuencia: valores exactos de Meta para cada segmento y campaña en los periodos predefinidos; con varias campañas se suman (≤ y ≥: una persona que ve dos campañas cuenta dos veces). El total es la suma del alcance de las campañas, no la suma de las filas (una persona puede estar en varias plataformas o ubicaciones). Con fechas personalizadas aparecen como n/d: el alcance por segmento no se puede calcular para un rango libre. En regiones solo se incluyen las filas con alcance de 20 o más personas. Verde = mejor y rojo = peor en la métrica de eficiencia principal del tipo de campaña (CPL, coste/seguidor, CPM o coste/interacc. social), solo entre segmentos con ≥ 3 % de la inversión. «Desconocida» = Meta no informa del dato. Los datos demográficos de Meta son estimados por perfil de usuario.</div>';
+function platView(){
+ const l=bRows(DATA.B.pos);const D=DATA.dims;
+ if(!l.length)return '<div class="box empty">Sin datos para estos filtros.'+((S.type==='alcance'||S.type==='engagement')?' Estas campañas solo tuvieron actividad en ene–feb 2026: prueba «Todo 2026».':'')+'</div>';
+ const sub='('+perLabel()+')';
+ return bTable('Rendimiento por plataforma',sub,grp(l,r=>D[r[2]]),k=>LBL.plat[k]||k,null,{head:'Plataforma',bk:'plat'})
+  +bTable('Rendimiento por ubicación',sub,grp(l,r=>D[r[2]]+'|'+D[r[3]]),k=>{const [a,b]=k.split('|');return (LBL.plat[a]||a)+' · '+(LBL.pos[b]||b)},null,{head:'Plataforma · ubicación',bk:'pos'})+bFoot;
+}
+function demoView(){
+ const a=bRows(DATA.B.ag),r=bRows(DATA.B.reg);const D=DATA.dims;
+ if(!a.length)return '<div class="box empty">Sin datos para estos filtros.'+((S.type==='alcance'||S.type==='engagement')?' Estas campañas solo tuvieron actividad en ene–feb 2026: prueba «Todo 2026».':'')+'</div>';
+ const sub='('+perLabel()+')';const AO=['18-24','25-34','35-44','45-54','55-64','65+','Unknown'];const GO=['female','male','unknown'];
+ return bTable('Rendimiento por edad',sub,grp(a,x=>D[x[2]]),k=>k==='Unknown'?'Desconocida':k,k=>AO.indexOf(k),{head:'Edad',bk:'age'})
+  +bTable('Rendimiento por sexo',sub,grp(a,x=>D[x[3]]),k=>LBL.gender[k]||k,k=>GO.indexOf(k),{head:'Sexo',bk:'gen'})
+  +bTable('Rendimiento por región',sub,grp(r,x=>D[x[2]]),k=>k,null,{head:'Región',noPv:true,top:30,bk:'reg'})+(S.type==='leads'?'<div class="foot" style="margin:-6px 0 12px">⚠ En la tabla de regiones, los leads suman alrededor de un 9 % menos que el total (Meta no asigna región a todos los leads). Por eso el CPL por región sale algo más alto que el real; úsalo para comparar regiones entre sí, no como valor absoluto.</div>':'')+bFoot;
+}
+
+// ---------- insights (análisis de los últimos 14 días; ver prompt de insights)
+const IW={cur:[addDays(LAST,-13),LAST],prv:[addDays(LAST,-27),addDays(LAST,-14)]};
+const INS={
+ sum:['<b>España (leads):</b> CPL de 4,72 € (−25 % frente a 6,31 €) con +5 % de inversión y +41 % de leads (436 frente a 310).',
+  '<b>Qué lo explica:</b> el lote de creatividades lanzado el 8/12 (TREE DOTS y ROSCÓN DE REYES): 56 % de los leads de España a 3,40 € de CPL, con menor CPM (6,86 € frente a 8,63 €) y mayor CTR (1,54 % frente a 1,11 %). El CPL diario de España pasó de unos 7 € a unos 3,5 € desde el 8/12.',
+  '<b>Lo que preocupa:</b> Portugal (CPL de 5,34 € frente a 3,59 €, +49 %) y la campaña de tráfico a Instagram (43 seguidores nuevos frente a 98; coste por seguidor de 1,70 € frente a 0,92 €).'],
+ ok:[
+ {lv:'Campaña',t:'PROVINCIAS (BROAD_30-55): la campaña con mejor resultado y más volumen',f:'CPL de 4,08 € (5,51 € antes, −26 %). 165 leads (38 % de los de España), CTR del 1,31 %, CR del 13,5 %, frecuencia 2,56. CPM bajó de 8,73 € a 7,23 €.',h:'Audiencia amplia + nuevas creatividades del 8/12 como principales.',c:'alta'},
+ {lv:'Creatividad',t:'Lote del 8/12 (TREE DOTS y ROSCÓN DE REYES) en España',f:'837 € (41 % de la inversión de España) y 246 leads (56 %) a CPL de 3,40 €, frente a 7,24 € que tenía España del 1 al 7/12 con los anuncios anteriores. CPM 6,86 € frente a 8,63 €; CTR 1,54 % frente a 1,11 %; CR 13,1 % frente a 10,8 %. Hook rate 33,8 %.',h:'Los anuncios antiguos también mejoraron tras el 8/12 (CPL 3,95 €, pero con solo 186 € y 47 leads, por un CR del 19,3 %). Parte de la mejora puede ser común (subasta menos cara después de Black Friday). El efecto atribuible al creativo se ve en el CPM y el CTR.',c:'alta'},
+ {lv:'Creatividad',t:'TREE DOTS: el anuncio más eficiente',f:'En PROVINCIAS: CPL 2,63 € (70 leads con 184 €), CR 17,5 %, hook 33,1 %. En LEAD_AD_TEST 3,94 € (49 leads) y en SIMILAR 3,39 € y 3,79 €.',h:'',c:'alta'},
+ {lv:'Creatividad',t:'ROSCÓN DE REYES: el que más atención retiene',f:'CTR 2,05 % (1,12 % el resto), hook 34,4 % y hold 48,6 % (el más alto de la cuenta). CPL 3,66 € con 77 leads, pero CR más bajo (9,4 %).',h:'Atrae muchos clics, pero convierte menos en formulario: posible clic de curiosidad por el ángulo festivo. Revisar que mensaje y formulario coincidan.',c:'media'},
+ {lv:'Campaña',t:'SIMILAR y LEAD_AD_TEST también mejoran',f:'SIMILAR: CPL 4,74 € (6,44 € antes, −26 %). LEAD_AD_TEST: 5,55 € (7,15 € antes, −22 %), con CTR del 0,94 % al 1,33 %.',h:'',c:'alta'},
+ {lv:'Segmento',t:'España: dónde sale más barato el lead',f:'Mujeres CPL 4,42 € (65 % del gasto) frente a hombres 5,50 €. 25-34 años: 3,55 € (71 leads, solo el 12 % del gasto). Andalucía 4,39 € (131 leads, 28 % del gasto). Instagram Feed: CR 25,1 % y CPL 4,32 €. Facebook Reels: 4,32 € (6,42 € antes).',h:'Los segmentos se solapan entre sí (no son efectos independientes).',c:'media'}],
+ ko:[
+ {lv:'Campaña',t:'Portugal empeora con la misma inversión',f:'CPL 5,34 € frente a 3,59 € (+49 %): 39 leads frente a 58 con 208 € en ambos periodos. CR del 12,5 % al 9,8 %; CTR del 0,92 % al 0,81 %. 19,5 leads/semana. Una sola imagen (Corporate_PT-05, ~8 meses activa) concentra el 68 % de la inversión (141 €).',h:'Con CTR casi estable y CR a la baja (frecuencia 2,47), apunta más a ubicación/tráfico o al formulario que a fatiga del anuncio.',c:'media'},
+ {lv:'Segmento',t:'Portugal: Facebook Feed concentra gasto sin resultados',f:'65 € (31 % del gasto de Portugal) y 5 leads: CPL 13,00 €, CR 5,0 %. Instagram Feed: CPL 2,59 € (13 leads).',h:'Muestras pequeñas (5 y 13 leads): tratarlo como señal para testear, no como conclusión firme.',c:'baja'},
+ {lv:'Creatividad',t:'Panettone (copia, LEAD_AD_TEST): clics sin leads',f:'1 lead con 38 € en este periodo (CPL 38,19 €) y 0 leads con 23 € en el anterior (61 € y 1 lead en total). CTR 1,78 % pero CR 1,6 %.',h:'Atrae clics pero no convierte: posible desajuste entre el anuncio y el formulario o público poco cualificado.',c:'media'},
+ {lv:'Creatividad',t:'Anuncios pausados el 8/12: la decisión era correcta',f:'COOKIES (CPL 8,90 € frente a 5,21 €, CR 8,7 %) y FULLY BAKED (14,46 € frente a 8,03 €, CR 6,7 %) gastaron 314 € (14 % de la inversión de leads) con un CPL más de dos veces el del lote nuevo.',h:'',c:'alta'},
+ {lv:'Campaña',t:'Tráfico a Instagram: caen los seguidores',f:'43 seguidores nuevos frente a 98 (−56 %) con −19 % de inversión; visitas al perfil 511 frente a 750 (−32 %); CTR 2,64 % frente a 3,08 %. Un solo anuncio de ~8 meses (BOOST-BRANDING), hook 14,2 %.',h:'El volumen es bajo (43 seguidores): leer como tendencia, no como dato firme.',c:'media'},
+ {lv:'Campaña',t:'SIMILAR: dos adsets por debajo de 50 leads/semana',f:'LK_LEADS_CUALIFICADOS_30-55: 39,5 leads/semana; LK_..._9:16: 33,5. Ambos por debajo de los ~50 eventos/semana que Meta pide para salir del aprendizaje.',h:'',c:'media'},
+ {lv:'Segmento',t:'España: Cataluña, Madrid y hombres, más caros',f:'Cataluña CPL 5,92 € y Madrid 5,79 € (31 % del gasto de España) frente a 4,39 € de Andalucía. Hombres 5,50 € (34 % del gasto).',h:'Diferencias de 25-35 % con ~55 leads por región; confirmar con otra quincena antes de actuar.',c:'media'}],
+ opt:[
+ {a:'Escalar PROVINCIAS un +20 % de presupuesto (máx. 30 %) y revisar cada 3-4 días.',m:'Mejor CPL y más volumen (CPL 4,08 €, 82 leads/semana).',i:'Alto',e:'Bajo',k:'CPL ≤ 4,5 € y ≥ 50 leads/semana. Frenar si el CPL sube >15 % durante 3 días.',r:'7 días'},
+ {a:'Producir 3-4 variantes de TREE DOTS y ROSCÓN (nuevos hooks, mismo ángulo). En ROSCÓN, mensaje/CTA más alineado con el formulario para subir el CR.',m:'Son los anuncios ganadores; los ángulos festivos caducan (Reyes, 6/01). Test: «el ángulo festivo baja el CPM y sube el CTR frente a recetas/producto genérico».',i:'Alto',e:'Medio',k:'CTR ≥ 1,4 %, hook ≥ 30 %, CR de ROSCÓN ≥ 12 %. Preparar ya un ángulo post-Reyes.',r:'14 días'},
+ {a:'Unir los dos adsets de SIMILAR en uno solo (duplicar y apagar el antiguo de forma gradual).',m:'Ambos <50 leads/semana (aprendizaje limitado).',i:'Medio',e:'Bajo',k:'Estado de aprendizaje y CPL ≤ 4,8 €.',r:'7-10 días'},
+ {a:'Pausar Panettone (copia) y vigilar BATONNET en SIMILAR (1 lead con 21 €). No pausar otros anuncios con <5 leads.',m:'Panettone: 61 € y 1 lead en dos periodos. BATONNET: muestra insuficiente.',i:'Bajo',e:'Bajo',k:'Pausar BATONNET si supera 40 € sin nuevos leads.',r:'7 días'},
+ {a:'Portugal: (1) lanzar 2-3 creatividades nuevas; (2) test de ubicaciones sin Facebook Feed (Instagram Feed/Stories + Facebook Reels); (3) revisar que el formulario esté en portugués y coincida con la promesa.',m:'CPL +49 %, CR a la baja, un solo anuncio con el 68 % del gasto, Facebook Feed con CPL 13 €.',i:'Medio',e:'Medio',k:'CPL ≤ 4,5 € y CR ≥ 11 %. Decidir con ≥ 25 leads, no antes.',r:'14 días'},
+ {a:'España: probar una edad mínima de 25 años (hoy 30-55) en un duplicado, sin tocar el adset ganador.',m:'25-34 rinde mejor (CPL 3,55 €, 71 leads) con solo el 12 % del gasto.',i:'Medio',e:'Medio',k:'CPL del duplicado ≤ 4,5 € con ≥ 30 leads.',r:'14 días'},
+ {a:'Tráfico a Instagram: sustituir el único anuncio (~8 meses) por 2-3 vídeos con hook más fuerte en los 3 primeros segundos. Prioridad baja frente a leads.',m:'Seguidores −56 %, coste por seguidor +85 %; hook del 14 %.',i:'Bajo',e:'Bajo',k:'Coste por seguidor ≤ 1,0 € (2026: 0,99 €).',r:'14 días'}],
+ lim:['El 8/12 coincidieron dos cambios (lote nuevo y pausa de 3 anuncios), así que no se puede aislar el efecto de cada uno.','El periodo anterior incluye Black Friday: CPM de 10,06 € del 24 al 30/11 frente a 8,05 € del 17 al 23/11. Parte de la mejora del CPL puede ser estacional.','Solo hay datos de plataforma: no se evalúa la calidad del lead. El CR alto no garantiza leads buenos.','Hook y hold solo aplican a vídeo. Los leads por región suman ~9 % menos que el total.','Las campañas de alcance y engagement no tienen gasto en estos 14 días y no se analizan.']
+};
+function insAgg(rows,f,t){const s=zero();rows.forEach(r=>{if(r[0]>=f&&r[0]<=t)add(s,r)});return s}
+function insCampTable(){
+ const L=typeRows;S_old=S.type;let h='';
+ DATA.camps.filter(c=>c.type==='leads'||c.type==='trafico').forEach(c=>{
+  const rows=DATA.D.filter(r=>ads[r[1]].c===c.id);const a=insAgg(rows,...IW.cur),b=insAgg(rows,...IW.prv);if(!a.spend)return;
+  const tr=c.type==='trafico';const rc=reachFor('campaign',c.id,'w14');
+  const ks=tr?['spend','fol','cps','cpm','ctr']:['spend','leads','cpl','cpm','ctr','cr'];
+  const dl=k=>{const v=M[k].f(a),p=M[k].f(b);if(v==null||!p)return '';const ch=(v-p)/p;const bad=BAD_UP.has(k)?ch>0:ch<0;return ' <small class="'+(Math.abs(ch)<0.02?'neu':bad?'bad':'good')+'">'+(ch>0?'+':'')+num(ch*100,0)+' %</small>'};
+  h+='<tr><td style="text-align:left">'+esc(c.name)+' <span class="tag">'+(ctry(c)==='PT'?'PT':'ES')+' · '+(tr?'tráfico IG':'leads')+'</span></td>'+ks.map(k=>'<td>'+M[k].fmt(M[k].f(a))+dl(k)+'</td>').join('')+'<td>'+(rc?num(rc.freq,2):'n/d')+'</td></tr>';
+ });
+ return '<div class="box"><h3>Campañas: últimos 14 días <span>('+dms(IW.cur[0])+' – '+dmy(IW.cur[1])+') y variación frente a los 14 anteriores ('+dms(IW.prv[0])+' – '+dms(IW.prv[1])+')</span></h3><table class="otable"><thead><tr><th>Campaña</th><th>Inversión</th><th>Leads / seguidores</th><th>CPL / coste seg.</th><th>CPM</th><th>CTR enlace</th><th>CR lead</th><th>Frecuencia</th></tr></thead><tbody>'+h+'</tbody></table><div class="foot">Colores: verde = mejora y rojo = empeora frente al periodo anterior (en costes, bajar es mejorar). En tráfico IG la columna CR no aplica. Frecuencia de los 14 días, exacta de Meta.</div></div>';
+}
+function insCreaTable(){
+ const byA={};DATA.D.forEach(r=>{if(r[0]>=IW.cur[0]&&r[0]<=IW.cur[1]){(byA[r[1]]=byA[r[1]]||{c:zero(),p:zero()});add(byA[r[1]].c,r)}else if(r[0]>=IW.prv[0]&&r[0]<=IW.prv[1]){(byA[r[1]]=byA[r[1]]||{c:zero(),p:zero()});add(byA[r[1]].p,r)}});
+ const camp={};DATA.camps.forEach(c=>{if(c.type!=='leads')return;const rows=DATA.D.filter(r=>ads[r[1]].c===c.id);camp[c.id]=insAgg(rows,...IW.cur)});
+ const list=[];Object.keys(byA).forEach(i=>{const a=ads[i];const c=campById[a.c];if(c.type!=='leads')return;const s=byA[i].c;if(!s.spend)return;
+  const cc=camp[a.c],cpl=s.leads?s.spend/s.leads:null,ccpl=cc.leads?cc.spend/cc.leads:null,pcpl=byA[i].p.leads?byA[i].p.spend/byA[i].p.leads:null;
+  const ok=s.leads>=5&&s.imp>=1000&&s.lc>=10;let cl='n',lab='Sin datos suficientes',sig='';
+  const vs=cpl&&ccpl?cpl/ccpl-1:null;
+  if(ok){if(vs<=-0.15){cl='g';lab='Ganadora'}else if(vs>=0.15){cl='l';lab='Perdedora'}else{cl='w';lab='A vigilar'}
+   if(pcpl&&cpl/pcpl-1>=0.15)sig='CPL '+('+'+num((cpl/pcpl-1)*100,0))+' % vs periodo anterior';else if(pcpl&&cpl/pcpl-1<=-0.15)sig='CPL '+num((cpl/pcpl-1)*100,0)+' % vs periodo anterior';else if(!pcpl)sig='Nuevo en el periodo'}
+  else sig=(s.leads<5?'< 5 leads':'')+(s.imp<1000?' · < 1.000 impresiones':'');
+  list.push({a,s,cl,lab,vs,sig,rc:reachFor('ad',a.id,'w14'),pcpl})});
+ list.sort((x,y)=>y.s.spend-x.s.spend);
+ const order={g:0,w:1,l:2,n:3};
+ const body=list.map(x=>{const s=x.s;return '<tr><td><div class="adn">'+(x.a.img?'<img class="thumb" src="'+x.a.img+'" data-ad="'+x.a.id+'">':'<div class="thumb"></div>')+'<div>'+esc(x.a.name)+'<small>'+esc(campById[x.a.c].name)+'</small></div></div></td><td><span class="cls '+x.cl+'">'+x.lab+'</span><br><small>'+esc(x.sig)+'</small></td><td>'+eur(s.spend,0)+'</td><td>'+num(s.leads)+'</td><td>'+M.cpl.fmt(M.cpl.f(s))+'</td><td>'+(x.vs==null?'–':(x.vs>0?'+':'')+num(x.vs*100,0)+' %')+'</td><td>'+M.ctr.fmt(M.ctr.f(s))+'</td><td>'+M.cr.fmt(M.cr.f(s))+'</td><td>'+(s.v3>0?pct(s.v3/s.imp,1):'n/a')+'</td><td>'+(s.v3>0?pct(s.thru/s.v3,1):'n/a')+'</td><td>'+(x.rc?num(x.rc.freq,2):'n/d')+'</td></tr>'}).join('');
+ return '<div class="box"><h3>Creatividades de leads clasificadas <span>('+dms(IW.cur[0])+' – '+dmy(IW.cur[1])+')</span></h3><table class="otable"><thead><tr><th>Anuncio</th><th>Clasificación</th><th>Inversión</th><th>Leads</th><th>CPL</th><th>CPL vs su campaña</th><th>CTR enlace</th><th>CR lead</th><th>Hook</th><th>Hold</th><th>Frecuencia</th></tr></thead><tbody>'+body+'</tbody></table><div class="foot"><b>Criterio:</b> Ganadora = CPL al menos un 15 % por debajo del de su campaña. Perdedora = al menos un 15 % por encima. A vigilar = dentro de ±15 %. Sin datos suficientes = menos de 5 leads, 1.000 impresiones o 10 clics en el enlace (no se juzga). Frecuencia exacta de los 14 días. El anuncio de tráfico a Instagram se analiza en la tabla de campañas.</div></div>';
+}
+function insView(){
+ const card=(x,cls)=>'<div class="icard '+cls+'"><span class="conf '+x.c+'">confianza '+x.c+'</span><div class="lv">'+x.lv+'</div><h4>'+x.t+'</h4><p>'+x.f+'</p>'+(x.h?'<p class="hyp"><b>Hipótesis:</b> '+x.h+'</p>':'')+'</div>';
+ const opt=INS.opt.map((o,i)=>'<tr><td><b>'+(i+1)+'</b></td><td>'+o.a+'</td><td>'+o.m+'</td><td class="imp">'+o.i+'</td><td>'+o.e+'</td><td>'+o.k+'</td><td>'+o.r+'</td></tr>').join('');
+ return '<div class="ins"><div class="box" style="background:#fffdf7"><h3>Análisis redactado el 15/12/2026 <span>(periodo analizado: 01/12 – 14/12/2026 frente a 17/11 – 30/11/2026) · solo datos de plataforma</span></h3><ul class="sum" style="list-style:disc;padding-left:34px">'+INS.sum.map(x=>'<li>'+x+'</li>').join('')+'</ul><div class="foot">Estos textos son una foto fija escrita con los datos hasta el 14/12/2026 y no se actualizan solos. Las tablas de campañas y creatividades de abajo sí se recalculan cada día con los últimos 14 días (hasta '+dmy(LAST)+').</div></div>'
+ +insCampTable()
+ +'<h2>✅ Qué funciona</h2><div class="cards">'+INS.ok.map(x=>card(x,'')).join('')+'</div>'
+ +'<h2>⚠️ Qué no funciona</h2><div class="cards">'+INS.ko.map(x=>card(x,'bad')).join('')+'</div>'
+ +'<h2>🚀 Optimizaciones propuestas <small style="font-weight:400;color:var(--mut)">(por orden de prioridad: impacto / esfuerzo)</small></h2><div class="box"><table class="otable"><thead><tr><th>#</th><th>Acción</th><th>Por qué (insight)</th><th>Impacto</th><th>Esfuerzo</th><th>Métrica de éxito</th><th>Revisar en</th></tr></thead><tbody>'+opt+'</tbody></table></div>'
+ +insCreaTable()
+ +'<div class="box"><h3>Limitaciones y cómo leer este análisis</h3><ul>'+INS.lim.map(x=>'<li>'+x+'</li>').join('')+'</ul></div></div>';
+}
+// ---------- render
+function render(){
+ const t=S.tab;const timeTab=['mensual','semanal','diario'].includes(t);const bTab=t==='plat'||t==='demo';
+ document.getElementById('fPeriod').style.display=timeTab?'none':'';
+ document.getElementById('fCustom').style.display=(!timeTab&&S.preset==='custom')?'':'none';
+ document.getElementById('fStatus').style.display=(timeTab||bTab)?'none':'';
+ document.getElementById('fCamp').style.display=t==='creas'?'':'none';
+ document.getElementById('fQ').style.display=(timeTab||bTab)?'none':'';
+ document.getElementById('kpis').innerHTML=timeTab?kpiCards():'';
+ document.getElementById('filtersBox').style.display=t==='ins'?'none':'';
+ document.getElementById('view').innerHTML=timeTab?timeView(t):t==='campanas'?campView():t==='creas'?creaView():t==='plat'?platView():t==='demo'?demoView():insView();
+}
+function buildCampMenu(){
+ const cs=DATA.camps.filter(c=>c.type===S.type&&(S.country==='all'||ctry(c)===S.country));S.camps=new Set(cs.map(c=>c.id));
+ document.getElementById('campMenu').innerHTML=cs.map(c=>'<label><input type="checkbox" value="'+c.id+'" checked> '+esc(c.name)+'</label>').join('');
+ document.getElementById('campSum').textContent='Todas las campañas';
+}
+(()=>{const f=document.getElementById('dFrom'),t=document.getElementById('dTo');[f,t].forEach(x=>{x.min=FIRST;x.max=LAST});f.value=addDays(LAST,-29);t.value=LAST;
+document.querySelector('#preset option[value=year]').textContent='Todo '+LAST.slice(0,4);
+document.getElementById('pillUpd').innerHTML='<i></i>Datos hasta el '+fmtL(LAST)+(DATA.updatedAt?' · actualizado '+DATA.updatedAt:'')})();
+document.getElementById('typeSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.type=b.dataset.t;S.preset=(S.type==='alcance'||S.type==='engagement')?'year':'30d';document.getElementById('preset').value=S.preset;document.querySelectorAll('#typeSeg button').forEach(x=>x.classList.toggle('on',x===b));S.sort={k:null,d:-1};buildCampMenu();render()};
+document.getElementById('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.tab=b.dataset.tab;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));render()};
+document.getElementById('preset').onchange=e=>{S.preset=e.target.value;render()};
+document.getElementById('dFrom').onchange=document.getElementById('dTo').onchange=render;
+document.getElementById('country').onchange=e=>{S.country=e.target.value;buildCampMenu();render()};
+document.getElementById('status').onchange=e=>{S.status=e.target.value;render()};
+document.getElementById('q').oninput=e=>{S.q=e.target.value;render()};
+document.getElementById('campMenu').onchange=e=>{const cs=[...document.querySelectorAll('#campMenu input')];S.camps=new Set(cs.filter(x=>x.checked).map(x=>x.value));document.getElementById('campSum').textContent=S.camps.size===cs.length?'Todas las campañas':S.camps.size+' de '+cs.length+' campañas';render()};
+document.getElementById('view').onclick=e=>{
+ const th=e.target.closest('th[data-k]');if(th){const k=th.dataset.k;S.sort=S.sort.k===k?{k,d:-S.sort.d}:{k,d:-1};render();return}
+ const ar=e.target.closest('[data-o]');if(ar){S.open[ar.dataset.o]=!S.open[ar.dataset.o];render();return}
+ const im=e.target.closest('img[data-ad]');if(im){const a=ads.find(x=>x.id===im.dataset.ad);document.getElementById('mimg').src=a.img;document.getElementById('mname').textContent=a.name;const l=document.getElementById('mlink');l.style.display=a.prev?'':'none';l.href=a.prev||'#';document.getElementById('modal').style.display='flex'}
+};
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.style.display='none'};
+buildCampMenu();render();
+</script></body></html>
